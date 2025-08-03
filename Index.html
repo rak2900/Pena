@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💨 Опасный Пук-розыгрыш! 💨</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            text-align: center;
+            background: linear-gradient(45deg, #ff00ff, #00ffff);
+            color: #8b4513;
+            padding: 20px;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: transform 1s;
+        }
+        .container {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 20px;
+            border: 5px dashed #ff69b4;
+            box-shadow: 0 0 30px #ffff00;
+            max-width: 600px;
+        }
+        h1 {
+            color: #ff0000;
+            text-shadow: 3px 3px 0 #00ff00;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        .warning {
+            font-size: 1.5em;
+            background-color: #ffff00;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 20px 0;
+            transform: rotate(-5deg);
+            display: inline-block;
+        }
+        .fart-button {
+            background-color: #8b4513;
+            color: white;
+            font-size: 1.8em;
+            padding: 20px 40px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 20px 0;
+            box-shadow: 0 10px 0 #5d2e0c;
+            transition: all 0.2s;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .fart-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 0 #5d2e0c;
+        }
+        .fart-button:active {
+            transform: translateY(10px);
+            box-shadow: 0 0 0 #5d2e0c;
+        }
+        .emoji {
+            font-size: 3em;
+            animation: bounce 1s infinite alternate;
+        }
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">💨🤢😆</div>
+        <h1>КНОПКА С ПУКОМ!</h1>
+        <div class="warning">ВНИМАНИЕ: ГРОМКИЙ ЗВУК!</div>
+        
+        <p>Нажми на кнопку, чтобы услышать мощный пук<br>и перевернуть экран!</p>
+        
+        <button class="fart-button" onclick="
+            // Воспроизводим звук пука
+            const fartSound = new Audio('https://www.myinstants.com/media/sounds/fart-with-reverb.mp3');
+            fartSound.play();
+            
+            // Переворачиваем экран
+            document.body.style.transform = 'rotate(180deg)';
+            
+            // Добавляем анимацию
+            document.body.style.background = 'linear-gradient(45deg, #00ffff, #ff00ff)';
+            
+            // Возвращаем через 3 секунды
+            setTimeout(() => {
+                document.body.style.transform = '';
+                alert('ПУ-У-УК! 😂 Это был всего лишь розыгрыш!');
+            }, 3000);
+        ">
+            НАЖМИ МЕНЯ!
+        </button>
+        
+        <p><small>Не нажимай в общественных местах! 🤫</small></p>
+    </div>
+
+    <!-- Дополнительные звуковые эффекты -->
+    <audio id="fart1" src="https://www.myinstants.com/media/sounds/fart.mp3" preload="auto"></audio>
+    <audio id="fart2" src="https://www.myinstants.com/media/sounds/fart-with-reverb.mp3" preload="auto"></audio>
+</body>
+</html>
